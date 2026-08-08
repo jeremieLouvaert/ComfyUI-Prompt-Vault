@@ -1,5 +1,7 @@
 # ComfyUI-Prompt-Vault
 
+![ComfyUI-Prompt-Vault](assets/hero.jpg)
+
 **A photographic prompt arsenal for ComfyUI** — not a text box, not a random wildcard roller. A precision tool built from real photographic knowledge.
 
 Browse curated templates or build prompts from real camera gear, lighting setups, film stocks, and mood presets. Zero AI slop. Everything in here produces results indistinguishable from real photography.
