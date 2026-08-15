@@ -2,7 +2,7 @@
 
 ![ComfyUI-Prompt-Vault](assets/hero.jpg)
 
-**A photographic prompt arsenal for ComfyUI** — not a text box, not a random wildcard roller. A precision tool built from real photographic knowledge.
+A photographic prompt arsenal for ComfyUI, built from real photographic knowledge rather than a text box or a wildcard roller.
 
 Browse curated templates or build prompts from real camera gear, lighting setups, film stocks, and mood presets. Zero AI slop. Everything in here produces results indistinguishable from real photography.
 
@@ -14,7 +14,7 @@ Browse curated templates or build prompts from real camera gear, lighting setups
 | **Prompt Vault — Build** | Assemble prompts from 100+ photographic components: camera, lighting, film, mood, composition. |
 | **Prompt Vault — Favorites** | Load, list, and manage your saved favorite prompts across sessions. |
 
-## Component Database
+## Component database
 
 | Component | Count | Examples |
 |-----------|-------|----------|
@@ -25,7 +25,7 @@ Browse curated templates or build prompts from real camera gear, lighting setups
 | **Quality Directives** | 7 | Ultra-realism (anti-AI), editorial print-ready, commercial product, documentary |
 | **Compositions** | 10 | Rule of thirds, golden ratio, environmental portrait, negative space |
 
-## Template Categories
+## Template categories
 
 - Portrait (studio, film, dramatic, medium format, B&W, timeless)
 - Fashion / Editorial (Vogue, location, backstage, film noir)
@@ -38,21 +38,21 @@ Browse curated templates or build prompts from real camera gear, lighting setups
 
 ## Workflow
 
-### Quick Draw: Browse → Generate
-Pick a template → edit if needed → connect to any generation node.
+### Quick draw: browse → generate
+Pick a template, edit if needed, connect to any generation node.
 
-### Full Pipeline: Browse → Build → Prompt Studio → Generate
+### Full pipeline: browse → build → Prompt Studio → generate
 1. **Browse** picks a base template for inspiration
 2. **Build** swaps the camera to Hasselblad, lighting to Rembrandt, film to Portra
-3. **Prompt Studio** (from ComfyUI-Gemini-Direct) refines with AI
+3. **Prompt Studio** (from ComfyUI-Gemini-Direct) refines it with AI
 4. **Gemini Direct** or **Higgsfield** generates the image
 
-### Build from Scratch
-Describe your subject → select components → get a structured photographic prompt.
+### Build from scratch
+Describe your subject, select components, get a structured photographic prompt.
 
 ## Favorites
 
-Star any prompt from Browse or Build. Favorites persist in `prompt_vault_favorites.json` in your ComfyUI root. Survives restarts.
+Star any prompt from Browse or Build. Favorites persist in `prompt_vault_favorites.json` in your ComfyUI root and survive restarts.
 
 ## Installation
 
@@ -61,9 +61,9 @@ cd ComfyUI/custom_nodes
 git clone https://github.com/jeremieLouvaert/ComfyUI-Prompt-Vault.git
 ```
 
-No dependencies — pure Python. Restart ComfyUI. Nodes appear under **AKURATE/Prompt Vault**.
+No dependencies, pure Python. Restart ComfyUI. Nodes appear under **AKURATE/Prompt Vault**.
 
-## What's NOT in here
+## What's not in here
 
 - Anime, cartoon, 3D render, pixel art prompts
 - "Trending on ArtStation" / "unreal engine" modifiers
@@ -77,4 +77,4 @@ MIT
 
 ## Author
 
-**Jeremie Louvaert** — [github.com/jeremieLouvaert](https://github.com/jeremieLouvaert)
+Jeremie Louvaert ([github.com/jeremieLouvaert](https://github.com/jeremieLouvaert))
