@@ -10,9 +10,9 @@ Browse curated templates or build prompts from real camera gear, lighting setups
 
 | Node | Purpose |
 |------|---------|
-| **Prompt Vault — Browse** | Filter and pick from 21 curated elite templates across 8 categories. Edit before output. |
-| **Prompt Vault — Build** | Assemble prompts from 100+ photographic components: camera, lighting, film, mood, composition. |
-| **Prompt Vault — Favorites** | Load, list, and manage your saved favorite prompts across sessions. |
+| **Prompt Vault - Browse** | Pick from 21 curated templates across 8 categories (prefixed by category), or supply a manual override in `edit_prompt`. |
+| **Prompt Vault - Build** | Assemble prompts from 100+ photographic components: camera, lighting, film, mood, composition. |
+| **Prompt Vault - Favorites** | Load, list, and manage your saved favorite prompts across sessions. |
 
 ## Component database
 
@@ -52,7 +52,7 @@ Describe your subject, select components, get a structured photographic prompt.
 
 ## Favorites
 
-Star any prompt from Browse or Build. Favorites persist in `prompt_vault_favorites.json` in your ComfyUI root and survive restarts.
+Star any prompt from Browse or Build. Favorites persist in `akurate/prompt_vault_favorites.json` inside your ComfyUI user directory (with automatic fallback from the legacy ComfyUI root path) and survive restarts.
 
 ## Installation
 

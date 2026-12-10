@@ -1,8 +1,9 @@
 [project]
 name = "comfyui-prompt-vault"
-description = "Photographic prompt arsenal — curated templates and component builder with real camera gear, lighting, film stocks"
-version = "1.0.0"
+description = "Photographic prompt arsenal: curated templates and component builder with real camera gear, lighting, film stocks"
+version = "1.0.1"
 license = { file = "LICENSE" }
+dependencies = []
 
 [project.urls]
 Repository = "https://github.com/jeremieLouvaert/ComfyUI-Prompt-Vault"
